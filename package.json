@@ -1,0 +1,10 @@
+{
+  "name": "smart-maintenance-request-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Data structures portfolio: indexed min-heap, hash lookup, and AVL date index",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
